@@ -26,6 +26,6 @@ Stores details of due actions including beneficiary ID, call champion ID, interv
 
 Stores details of conversations between the beneficiary and call champions, including call status,summary of conversation and action items to be carried out.
 
-### mct_checklist
+### mct_checklist_master
 
-Stores details of action items
+Stores details of action items including when (reference week number) and in what situation they need to be carried out.
