@@ -20,7 +20,7 @@ Maintains details of the users of the web app who are mct_field_workers and mct_
 
 ###  mct_due_list
 
-Stores details of due actions including beneficiary ID, call champion ID, intervention date, action ID (of the action needed to be taken)  and reminder status
+Stores details of action items that are due to be carried out including beneficiary ID, ID of the call champion who initiated the action item, intervention date (date the action needs to be carried out), ID of the action item (details of which are stored in table 'mct_checklist_master') and the reminder status.
 
 ### mct_callchampion_report
 
