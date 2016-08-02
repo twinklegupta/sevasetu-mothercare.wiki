@@ -1,0 +1,31 @@
+## DB Schema
+
+![](https://github.com/twinklegupta/sevasetu-mothercare/blob/master/images/dbschema.png)
+
+### mct_beneficiary
+
+Stores data about mothers in rural areas, including details like name, husband's name, phone number, due date and ID of the field worker assigned.
+
+### mct_field_workers
+
+Maintains data about the field workers. One field worker may be assigned to many rural mothers/beneficiaries.
+
+### mct_call_champions
+
+Maintains details of call champions
+
+### mct_user
+
+Maintains details of the users of the web app who are mct_field_workers and mct_call_champions
+
+###  mct_due_list
+
+Stores details of due actions including beneficiary ID, call champion ID, intervention date, action ID (of the action needed to be taken)  and reminder status
+
+### mct_callchampion_report
+
+Stores details of conversations between the beneficiary and call champions, including call status,summary of conversation and action items to be carried out.
+
+### mct_checklist
+
+Stores details of action items
