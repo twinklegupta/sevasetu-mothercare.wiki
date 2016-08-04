@@ -20,7 +20,8 @@ Maintains details of the users of the web app who are mct_field_workers and mct_
 
 ###  mct_due_list
 
-Stores details of action items that are due to be carried out including beneficiary ID, ID of the call champion who initiated the action item, intervention date (date the action needs to be carried out), ID of the action item (details of which are stored in table 'mct_checklist_master') and the reminder status.
+Given the expected date of delivery of a mother (table: mct_beneficiary, field: dt_due_date), a fixed number of interventions are calculated for the mother. These interventions are the dates when the call champions call the mother. Each row in this table denotes one such intervention. Each intervention has a specific agenda (details of which are stored in table 'mct_checklist_master') which the call champion picks up and discusses. The status of whether the call champion/the mother have been reminded over sms/email is maintained in the field 'reminder_status'.
+
 
 ### mct_callchampion_report
 
